@@ -9,6 +9,7 @@ you run it statically.
 **Static methods:**
 
 `User::all()` >>> Runs the following query: 'SELECT * FROM [model_table_name];'.
+
 `User::where($key, $value)` >>> Starts the condition builder and adds WHERE to the query with PDO: '... WHERE $key = $value'.
 
 **Public methods:**
