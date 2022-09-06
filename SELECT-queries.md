@@ -14,6 +14,9 @@ you run it statically.
 **Public methods:**
 
 `User::where(...)->andWhere($key, $value)` >>> Adds AND to the query with PDO: '... WHERE ... AND $key = $value'.
+
 `User::where(...)->orWhere($key, $value)` >>> Adds OR to the query with PDO: '... WHERE ... OR $key = $value'.
+
 `User::where(...)->get()` >>> Executes the query and returns all the data as an associative array.
+
 `User::where(...)->first()` >>> Executes the query and returns the first found data as an associative array.
