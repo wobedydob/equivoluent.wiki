@@ -10,13 +10,5 @@ as a coding challenge for myself.
 Besides that, you are absolutely welcome to use this and expand it in your will.
 ## 🗒️ Wiki Documents
 
-* [Home]()
-* [Usage]()
-    * [Query Types]()
-        * [SELECT]()
-        * [INSERT]()
-        * [UPDATE]()
-        * [DELETE]()
-    * [Models]()
-        * [Creating a Model]()
-        * [Using a Model]()
+* [Home](https://github.com/wobedydob/equivoluent/wiki/%F0%9F%90%B3-Equivoluent)
+* [Usages](https://github.com/wobedydob/equivoluent/wiki/%F0%9F%93%9D-Usages)
