@@ -2,6 +2,7 @@
 The goal of Equivoluent is to be as easy-to-use as possible, to get started follow the following
 steps:
 
+<br>
 
 ## 🛫 Getting Started
 **Step 1:** Clone this project:
@@ -22,8 +23,11 @@ $db_name = ''; // Name of your database
 $db_user = ''; // Username of database user
 $db_password = ''; //Password of database user
 ```
+<br>
 
 **Step 3:** Create a database and a new table.
+
+<br>
 
 ## 🚀 Query Usage
 
