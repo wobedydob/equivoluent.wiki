@@ -1,8 +1,9 @@
-## 🛫 Getting Started
 The goal of Equivoluent is to be as easy-to-use as possible, to get started follow the following
 steps:
 
 <br>
+
+## 🛫 Getting Started
 
 **Step 1:** Clone this project:
 ```
