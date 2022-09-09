@@ -1,4 +1,4 @@
-📝 Usages
+# 📝 Usages
 The goal of Equivoluent is to be as easy-to-use as possible, to get started follow the following
 steps:
 
