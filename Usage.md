@@ -25,15 +25,18 @@ $db_password = ''; //Password of database user
 
 **Step 3:** Create a database and a new table.
 
-## 🤓 Code Usage
+## 🚀 Query Usage
 
 Equivoluent has a "[Query](https://github.com/wobedydob/equivoluent/blob/master/lib/classes/Module/Query.php)" object that has all the CRUD (Create, Read, Update & Delete) functionalities.
 In other words, SELECT - INSERT - UPDATE - DELETE are all available within the Query module.
 
-* [Query:]()
-    * [SELECT]()
-    * [INSERT]()
-    * [UPDATE]()
-    * [DELETE]()
-* [Model:]()
-    * [User - EXAMPLE]()
+The current build for Equivoluent is [0.2.1](https://github.com/wobedydob/equivoluent#-versions) in which you are
+able to run basic [SELECT]() - [INSERT]() - [UPDATE]() - [DELETE]() queries.
+
+### ⛔ Currently Not Usable:
+The methods within Query are currently protected. I am still figuring out how to properly
+implement this.
+
+My goal is that you'd be able to use the Query module separate from Models.
+Now the only way to execute any query is with a Model implementation.
+Read: [Models]().
