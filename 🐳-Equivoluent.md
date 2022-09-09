@@ -1,5 +1,3 @@
-# 🐳 Equivoluent
-
 Welcome to "[Equivoluent](https://github.com/wobedydob/equivoluent)" a PHP built MYSQL query handler inspired on
 [Laravel - Eloquent](https://laravel.com/docs/9.x/eloquent).
 
